@@ -1,0 +1,475 @@
+/*Estilos generales*/
+
+*{
+   margin: 0px;
+   padding: 0px;
+   font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; 
+}
+
+p, h2, h3, ul{
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+ul, ol{
+    margin-left: 20px;
+}
+
+
+body{
+    
+    background-color: #5C6166!important;
+    /*background-color: #6E757B!important;*/
+    
+}
+/*Estilos Cabecera*/
+header{
+    width: 1212px;
+    height: 140px;
+    background-color: #23282B;
+    margin: 0px auto;
+}
+#logotipo{
+    width: 40%;
+    height: 140px;
+    margin:0 auto;
+}
+#logotipo img {
+    display: block;
+    width: 80px;
+    float: left;
+    margin-top:20px; 
+    
+}
+#logotipo h1{
+    display:block;
+    float: left;
+    margin-top: 45px;
+    margin-left: 20px;
+    letter-spacing: 2px;
+    /*text-transform: uppercase;*/
+    font-weight: lighter;
+    color:#2ba977;
+}
+
+/**Estilos barra navegacion*/
+nav{
+    width: 1250px;
+    height: 40px;
+    margin: 0 auto;
+    background-color: #1B1E1F;
+    border: 1px solid #333333;
+    box-shadow: 0px 22px 22px gray;
+    font-size: 15px;
+    /*margin-bottom:145px;*/
+}
+
+nav ul{
+    list-style: none;
+    text-decoration: none;
+}
+nav ul li{
+    line-height: 40px;
+    float: left;
+}
+
+nav ul li a{
+    display: block;
+    padding-left: 10px;
+    padding-right: 10px;
+    color: #d1d4d6;
+    text-decoration: none;
+}
+
+nav ul li a:hover{
+    background: #2ba977;
+    box-shadow: 0px 0px 5px #333333 inset;
+    color: white;
+    transition: all 300ms;
+}
+
+.barra {
+    position: relative;
+    width: 1250px;
+    margin: 0 auto;
+}
+
+.esquina-izquierda {
+    position: absolute;
+    left: 0;
+    top: 0;
+    border-left: 20px solid transparent;
+    border-top: 10px solid #2b2f30;
+}
+
+.esquina-derecha {
+    position: absolute;
+    right: 0;
+    top: 0;
+    border-right: 20px solid transparent;
+    border-top: 10px solid #2b2f30;
+}
+
+.relleno-barra{
+    margin-top:-4px;
+    margin-left:19px;
+    display: block;
+    width: 1211px;
+    background:#2b2f30;
+    height: 10px;
+    float:left;
+}
+
+/*Estilos contenido central*/
+#content{
+    width: 1212px;
+    min-height: 930px;
+    margin: 0 auto;
+    margin-bottom: 30px;
+    margin-top:50px
+}
+
+.box{
+    background: #A9A9A9;
+    width:95%;
+    min-height: 930px;
+    padding:20px;
+    border:1px solid #ddd;
+    border-radius: 2px;
+    margin: 0 auto;
+}
+.title{
+    color: #444;
+    letter-spacing: 1px;
+    font-size: 30px;
+    margin-bottom:10px;
+}
+.title_com{
+    color: #444;
+    letter-spacing: 1px;
+    font-size: 30px;
+    margin-top:10px;
+    margin-bottom:10px;
+}
+
+footer{
+    width: 1250px;
+    background-color: #23282B;
+    border:1px solid #333;
+    color: #d1d4d6;
+    text-align: center;
+    margin: 0 auto;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    box-shadow: 0px 0px 20px gray;
+}
+/* Estilos para tablas */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+    background-color: #d6d6d6; /* gris claro que contrasta con el box */
+    box-shadow: 0px 2px 8px rgba(0,0,0,0.2);
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+table th {
+    background-color: #23282B; /* mismo color que el header */
+    color: #d1d4d6;            /* gris claro del nav */
+    text-align: center;
+    padding: 10px;
+    font-weight: normal;
+    letter-spacing: 1px;
+}
+
+table td {
+    text-align: center;
+    padding: 8px;
+    color: #333;
+    border-bottom: 1px solid #bbb;
+}
+
+table tr:nth-child(even) {
+    background-color: #E0E0E0; /* alterna filas con gris claro */
+}
+
+table tr:hover {
+    background-color: #2BA977; /* verde acento al pasar el mouse */
+    color: white;
+    transition: all 300ms;
+}
+
+.imagen_1 {
+    text-align: center;   /* centra la imagen */
+    margin: 20px auto;    /* agrega espacio alrededor */
+}
+
+.contenedor-cuadros {
+  display: flex;
+  justify-content: space-around;
+  margin: 20px;
+}
+
+.cuadro {
+  background-color: #f2f2f2;
+  border: 2px solid #ccc;
+  border-radius: 10px;
+  width: 250px;
+  padding: 20px;
+  text-align: center;
+  transition: transform 0.3s ease; /* transición suave */
+  cursor: pointer;
+}
+
+.cuadro:hover {
+  transform: scale(1.1); /* se agranda un poco */
+  border-color: #4CAF50; /* opcional: cambia color del borde al pasar el mouse */
+}
+hr {
+  border: none;             /* quita el borde por defecto */
+  height: 3px;              /* grosor */
+  background-color: #2ba977; /* color verde que combina con tu paleta */
+  margin: 20px 0;           /* espacio arriba y abajo */
+}
+hr.negro {
+  border: none;
+  height: 2px;
+  width: 1150px;
+  margin: 20px auto;
+  background-color: black; /* negro */
+}
+li.comment{
+  border: black;
+  border: 1px solid #ccc;       /* borde gris claro */
+  border-radius: 6px;           /* esquinas redondeadas */
+  padding: 10px;                /* espacio interno */
+  margin-bottom: 15px;          /* separación entre comentarios */
+  background-color: #f9f9f9;    /* fondo suave */
+  list-style: none; 
+  
+}
+li.comment:hover{
+  border: black;
+  border: 1px solid #ccc;       /* borde gris claro */
+  border-radius: 6px;           /* esquinas redondeadas */
+  padding: 10px;                /* espacio interno */
+  margin-bottom: 15px;          /* separación entre comentarios */
+  background-color: #f9f9f9;    /* fondo suave */
+  list-style: none; 
+  transform: scale(1.1);
+}
+
+#circle {
+  width: 100px;
+  height: 100px;
+  background: grey;
+  border-radius: 50%
+}
+
+li.comment h4 {
+  margin: 0;                    /* quita espacio extra arriba */
+  font-size: 1.1em;             /* tamaño un poco mayor */
+}
+
+li.comment span {
+  font-size: 0.8em;             /* fecha más pequeña */
+  color: gray;                  /* color discreto */
+  margin-left: 10px;            /* espacio respecto al título */
+}
+
+li.comment a {
+  color: red;                   /* enlace en rojo */
+  text-decoration: none;        /* sin subrayado */
+  margin-left: 15px;            /* lo separa de la fecha */
+}
+
+li.comment a:hover {
+  text-decoration: underline;   /* subrayado al pasar el mouse */
+}
+
+.enlace-eliminar {
+  color: black;
+  text-decoration: none;
+  font-size: 0.9em;
+  margin-left: 20px;
+}
+.enlace-eliminar:hover {
+  color: red; /* opcional: cambia de color al pasar el mouse */
+}
+
+.contenedor-jugadores {
+  display: grid; /* usamos grid */
+  grid-template-columns: repeat(3, 1fr); /* 3 columnas iguales */
+  gap: 25px; /* espacio entre tarjetas */
+  margin: 30px 0;
+}
+
+.jugador {
+  background-color: #f2f2f2;
+  border: 2px solid #ccc;
+  border-radius: 10px;
+  width: 280px;
+  padding: 15px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.jugador img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  transition: transform 0.3s ease;
+}
+
+.jugador:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+  border-color: #2ba977;
+}
+
+.jugador:hover img {
+  transform: scale(1.08);
+}
+
+.jugador h3 {
+  margin-top: 10px;
+  color: #333;
+}
+
+.jugador p {
+  font-size: 14px;
+  color: #555;
+  margin-top: 5px;
+}
+
+.contenedor-estadios {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  margin: 30px 0;
+}
+
+.estadio {
+  background-color: #f2f2f2;
+  border: 2px solid #ccc;
+  border-radius: 10px;
+  width: 280px;
+  padding: 15px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.estadio img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  transition: transform 0.3s ease;
+}
+
+.estadio:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+  border-color: #2ba977;
+}
+
+.estadio:hover img {
+  transform: scale(1.08);
+}
+
+.estadio h3 {
+  margin-top: 10px;
+  color: #333;
+}
+
+.estadio p {
+  font-size: 14px;
+  color: #555;
+  margin-top: 5px;
+}
+
+.box form {
+    width: 40%;
+}
+.box form input,
+.box form label{
+    display:block;
+    padding: 5px;
+    padding-left: 0px;
+}
+
+.barra form input [type="text"],
+.box form textarea,
+.box form select{
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+.box form select{
+    width: 100px;
+    padding: 5px;
+}
+
+.box form input[type= 'submit'],
+.box form input[type= 'button'],
+.box form button{
+    padding: 10px;
+    margin-top: 5px;
+    background: #2ba977;
+    border: 1px black;
+    color: white;
+    transition: 300ms all;
+}
+
+.box form input[type= 'submit']:hover,
+.box form input[type= 'button']:hover,
+.box form button:hover{
+    cursor:pointer;
+    background: #1f7e58;
+   
+}
+.comment-header {
+  display: flex;
+  align-items: center;   /* centra verticalmente */
+  gap: 1px;              /* menos separación entre avatar y texto */
+}
+
+.perfil {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background-image: url('/static/images/avatar.png');
+  background-size: cover;
+  background-position: center;
+  flex-shrink: 0;
+}
+
+.comment-info {
+  display: flex;
+  align-items: center;
+  gap: 0px;              /* menos separación entre nombre, fecha y eliminar */
+  flex: 1;
+}
+
+.nombre {
+  font-weight: bold;
+  font-size: 1.1em !important;      /* más grande */
+  color:  black !important; /* verde de tu paleta */
+}
+
+.fecha {
+  font-size: 0.85em;
+  color: gray;
+}
+
+.eliminar {
+  color: red;
+  text-decoration: none;
+}
+
+.eliminar:hover {
+  text-decoration: underline;
+}
+
+

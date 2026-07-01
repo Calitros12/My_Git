@@ -1,0 +1,47 @@
+{% extends 'layout.html' %}
+
+{% block title %} Formularios en Django {% endblock %}
+{% block content %}
+<h1 class="title">Agrega tu comentario</h1>
+
+<form action ="{% url 'save' %}" method="POST">
+    {% csrf_token %}
+    <label for="title"> Nombre completo</label>
+    <input type="text" name="title" placeholder="Mete tu nombre"/>
+
+    <label for="content"> Comentarios</label>
+    <textarea name="content" placeholder="Mete tu nombre"></textarea>
+
+    <label for="public"> Publicado?</label>
+    <select name="public">
+        <option value="1">Si</option>
+        <option value="0">No</option>
+    </select>
+    <input type="submit" value="Guardar"/>
+
+</from>
+<hr class="negro">
+
+<h1 class="title_com">Comentarios</h1>
+    <ul>
+        {% for articulo in articulos %}
+            <li class="comment">
+                <div class="comment-header">
+                    <div class="perfil"></div>
+                    <div class="comment-info">
+                        <span class="nombre">{{articulo.title}}</span> <!--{{articulo.id}} . -->
+                        <span class="fecha">{{articulo.created_at}}</span>
+                        <a href="{% url 'borrar' id=articulo.id %}" class="eliminar">Eliminar</a>
+                    </div>
+                </div>
+                <p>{{articulo.content}}</p>
+            </li>
+            
+
+            
+
+        {% endfor %}
+    </ul>
+
+
+{% endblock %}

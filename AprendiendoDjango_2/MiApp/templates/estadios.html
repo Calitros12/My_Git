@@ -1,0 +1,115 @@
+{% extends 'layout.html' %}
+{% block title %} Estadios Importantes {% endblock %}
+{% block content %}
+<h1 class="title">Estadios Emblematicos</h1>
+<p>Conoce a los estadios mas importantes de cada país.</p>
+<hr> <!-- Línea divisora -->
+<h1 class="title">Mexico</h1>
+<div class="contenedor-estadios">
+  {% load static %}
+  <div class="estadio">
+    <img src="{% static 'images/azteca.jpg' %}" alt="Estadio Azteca" title="Estadio Azteca">
+    <h3>Estadio Azteca</h3>
+    <p>
+        Inaugurado en 1966, con una capacidad de más de 87,000 espectadores, 
+        el Estadio Azteca es uno de los recintos más emblemáticos del fútbol mundial. 
+        Ha sido sede de dos finales de Copa del Mundo (1970 y 1986) y será nuevamente 
+        protagonista en el Mundial 2026. Un dato curioso es que aquí se vivió el famoso 
+        “Gol del Siglo” de Diego Maradona contra Inglaterra en 1986.
+    </p>
+  </div>
+
+  <div class="estadio">
+    <img src="{% static 'images/guadalajara.jpg' %}" alt="Estadio Akron" title="Estadio Akron">
+    <h3>Estadio Akron</h3>
+    <p>
+        Inaugurado en 2010, con una capacidad aproximada de 46,000 espectadores, 
+        el Estadio Akron es la casa del Club Deportivo Guadalajara (Chivas). 
+        Será una de las sedes del Mundial 2026 en México. 
+        Un dato curioso es que su diseño moderno simula un volcán cubierto de césped, 
+        lo que lo convierte en uno de los estadios más distintivos del país.
+    </p>
+  </div>
+
+  <div class="estadio">
+    <img src="{% static 'images/BBVA.jpg' %}" alt="Estadio BBVA" title="Estadio BBVA">
+    <h3>Estadio BBVA (Monterrey)</h3>
+    <p>
+        Inaugurado en 2015, con una capacidad aproximada de 53,500 espectadores, 
+        el Estadio BBVA es la casa del Club de Fútbol Monterrey. 
+        Es considerado uno de los estadios más modernos de México y será sede del Mundial 2026. 
+        Un dato curioso es que su diseño está inspirado en la silueta del Cerro de la Silla, 
+        un ícono de la ciudad de Monterrey.
+    </p>
+  </div>
+  
+</div>
+<hr> <!-- Línea divisora -->
+<h1 class="title">Estados Unidos</h1>
+
+<div class="contenedor-estadios">
+  <div class="estadio">
+      <img src="{% static 'images/metlife.jpg' %}" alt="MetLife Stadium" title="MetLife Stadium">
+      <h3>MetLife Stadium (Nueva Jersey, EE.UU.)</h3>
+      <p>
+          Inaugurado en 2010, con capacidad para 82,500 espectadores, 
+          el MetLife Stadium es uno de los recintos más modernos de Estados Unidos. 
+          Será sede de la final del Mundial 2026. 
+          Un dato curioso es que es el único estadio compartido por dos equipos de la NFL: 
+          los New York Giants y los New York Jets.
+      </p>
+  </div>
+
+  <div class="estadio">
+      <img src="{% static 'images/sofi.jpg' %}" alt="SoFi Stadium" title="SoFi Stadium">
+      <h3>SoFi Stadium (Los Ángeles, EE.UU.)</h3>
+      <p>
+          Inaugurado en 2020, con capacidad para 70,000 espectadores, 
+          el SoFi Stadium es uno de los más modernos del mundo, con pantallas 360° y arquitectura innovadora. 
+          Será sede del Mundial 2026. 
+          Un dato curioso es que su construcción costó más de 5 mil millones de dólares, 
+          convirtiéndolo en el estadio más caro jamás construido.
+      </p>
+  </div>
+
+  <div class="estadio">
+      <img src="{% static 'images/bcplace.jpg' %}" alt="BC Place" title="BC Place">
+      <h3>BC Place (Vancouver, Canadá)</h3>
+      <p>
+          Inaugurado en 1983, con capacidad para 54,500 espectadores, 
+          el BC Place es famoso por su techo retráctil y su diseño futurista. 
+          Será una de las sedes del Mundial 2026 en Canadá. 
+          Un dato curioso es que fue el estadio donde se jugó la final del Mundial Femenino 2015.
+      </p>
+  </div>
+</div>
+<hr> <!-- Línea divisora -->
+<h1 class="title">Canadá</h1>
+
+<div class="contenedor-estadios">
+  {% load static %}
+
+  <div class="estadio">
+    <img src="{% static 'images/bcplace_c.jpg' %}" alt="BC Place" title="BC Place">
+    <h3>BC Place (Vancouver)</h3>
+    <p>
+        Inaugurado en 1983, con capacidad para 54,500 espectadores, 
+        el BC Place es famoso por su techo retráctil y su diseño futurista. 
+        Será una de las sedes del Mundial 2026 en Canadá. 
+        Un dato curioso es que aquí se jugó la final del Mundial Femenino 2015.
+    </p>
+  </div>
+
+  <div class="estadio">
+    <img src="{% static 'images/bmofield.jpg' %}" alt="BMO Field" title="BMO Field">
+    <h3>BMO Field (Toronto)</h3>
+    <p>
+        Inaugurado en 2007, con capacidad para 30,000 espectadores, 
+        el BMO Field es la casa del Toronto FC de la MLS. 
+        Será sede del Mundial 2026 y se ampliará para albergar más público durante el torneo. 
+        Un dato curioso es que fue el primer estadio de Canadá construido específicamente para fútbol.
+    </p>
+  </div>
+</div>
+
+{% endblock %}

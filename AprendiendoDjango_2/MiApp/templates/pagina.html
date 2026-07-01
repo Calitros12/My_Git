@@ -1,0 +1,34 @@
+{% extends 'layout.html' %}
+
+{% block title %} Fase de grupos {% endblock %}
+{% block content %}
+<h1 class="title">Pagina de mi web</h1>
+<p> Creado por Carlos Salazar </p>
+<p>
+    En esta sección podrás consultar la fase de grupos del Mundial 2026, 
+    donde se presentan los doce grupos con las selecciones clasificadas. 
+    Aquí encontrarás la organización inicial del torneo, el punto de partida 
+    hacia la emoción de los partidos y el camino que llevará a los equipos 
+    hacia la siguiente ronda.
+</p>
+
+<h2>Partidos de 32avos de final</h2>
+<table>
+    <thead>
+        <tr>
+            <th>Equipo 1</th>
+            <th>Resultado</th>
+            <th>Equipo 2</th>
+        </tr>
+    </thead>
+    <tbody>
+        {% for partido in partidos_32avos %}
+        <tr>
+            <td>{{ partido.equipo1 }}</td>
+            <td>{{ partido.goles1 }} - {{ partido.goles2 }}</td>
+            <td>{{ partido.equipo2 }}</td>
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>
+{% endblock %}

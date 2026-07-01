@@ -1,0 +1,45 @@
+{% extends 'layout.html' %}
+{% block title %} Jugadores Importantes {% endblock %}
+{% block content %}
+<h1 class="title">Jugadores Destacados del Mundial</h1>
+<p>Conoce a tres de los jugadores más influyentes en la historia reciente de los mundiales.</p>
+
+<div class="contenedor-jugadores">
+  {% load static %}
+
+  <div class="jugador">
+    <img src="{% static 'images/messi.jpg' %}" alt="Lionel Messi" title="Lionel Messi">
+    <h3>Lionel Messi</h3>
+    <p>Ha jugado 5 mundiales (2006, 2010, 2014, 2018, 2022) y ha marcado 13 goles. Campeón del mundo en 2022 con Argentina.</p>
+  </div>
+
+  <div class="jugador">
+    <img src="{% static 'images/cristiano.jpg' %}" alt="Cristiano Ronaldo" title="Cristiano Ronaldo">
+    <h3>Cristiano Ronaldo</h3>
+    <p>Participó en 5 mundiales (2006, 2010, 2014, 2018, 2022) y ha anotado 8 goles. Capitán histórico de Portugal.</p>
+  </div>
+
+  <div class="jugador">
+    <img src="{% static 'images/mbappe.jpg' %}" alt="Kylian Mbappé" title="Kylian Mbappé">
+    <h3>Kylian Mbappé</h3>
+    <p>Ha jugado 2 mundiales (2018, 2022) y suma 12 goles. Campeón en 2018 y subcampeón en 2022 con Francia.</p>
+  </div>
+  <div class="jugador">
+    <img src="{% static 'images/raul.jpg' %}" alt="Raúl Jiménez" title="Raúl Jiménez">
+    <h3>Raúl Jiménez</h3>
+    <p>Ha jugado 3 mundiales (2014, 2018, 2022) con México. Delantero reconocido por su potencia y juego aéreo.</p>
+  </div>
+
+  <div class="jugador">
+    <img src="{% static 'images/neymar.jpg' %}" alt="Neymar Jr." title="Neymar Jr.">
+    <h3>Neymar Jr.</h3>
+    <p>Participó en 3 mundiales (2014, 2018, 2022) y ha marcado 8 goles. Figura clave de Brasil en la última década.</p>
+  </div>
+
+  <div class="jugador">
+    <img src="{% static 'images/lamine.jpg' %}" alt="Lamine Yamal" title="Lamine Yamal">
+    <h3>Lamine Yamal</h3>
+    <p>Debutó en el Mundial 2026 con España. Promesa joven que destaca por su velocidad y habilidad técnica.</p>
+  </div>
+</div>
+{% endblock %}

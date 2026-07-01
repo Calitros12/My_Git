@@ -1,0 +1,1 @@
+import{dom}from"./dom.js";import{runtime}from"./ext.js";{const t=runtime.getManifest();dom.text("#aboutNameVer",`${t.name} ${t.version}`)}dom.attr("a","target","_blank"),dom.on("#dashboard-nav","click",".tabButton",(t=>{dom.body.dataset.pane=t.target.dataset.pane}));export function hashFromIterable(t){return Array.from(t).sort().join("\n")}

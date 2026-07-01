@@ -1,0 +1,14 @@
+{
+   "enableForAllSites": {
+      "message": "Activer pour tous les sites"
+   },
+   "enableForCurrentSite": {
+      "message": "Activer pour le site actuel"
+   },
+   "extDesc": {
+      "message": "Blocage de publicités puissant, amélioration de la confidentialité, renforcement de la sécurité, facile à utiliser, vitesses de chargement plus rapides et autonomie prolongée de la batterie."
+   },
+   "extName": {
+      "message": "Meilleur bloqueur de publicités pour Chrome - AdBloq"
+   }
+}

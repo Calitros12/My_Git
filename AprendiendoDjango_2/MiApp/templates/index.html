@@ -1,0 +1,52 @@
+{% extends 'layout.html' %}
+
+{% block title %} {{title}} {% endblock %}
+
+{% block content %}
+<!--Esto es un comentario en HTML-->
+{% comment 'esto es un comentario con Django' %}
+    <h1>Hola hola hola </h1>
+{% endcomment %}
+
+<h1 class="title">{{title}}</h1>
+
+<p>{{mi_variable}}</p>
+
+{% comment 'esto es un comentario con Django' %}
+  {% if nombre and nombre == 'Carlos Salazar'%}
+      <p>{{nombre}}</p>
+{%else%}
+    <strong> El nombre no existe o no coincide</strong>
+{% endif%}
+{% endcomment %}
+
+<h3> Listas de grupos del Mundial 2026 </h3>
+{% for grupo, equipos in grupos.items %}
+  <h4>{{ grupo }}</h4>
+  <table border="1" cellpadding="5" cellspacing="0">
+    <thead>
+      <tr>
+        <th>Nombre del equipo</th>
+        <th>Ganados</th>
+        <th>Empatados</th>
+        <th>Perdidos</th>
+        <th>Puntos</th>
+      </tr>
+    </thead>
+    <tbody>
+      {% for equipo in equipos %}
+        <tr>
+          <td>{{ equipo.nombre }}</td>
+          <td>{{ equipo.ganados }}</td>
+          <td>{{ equipo.empatados }}</td>
+          <td>{{ equipo.perdidos }}</td>
+          <td>{{ equipo.puntos }}</td>
+        </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+{% endfor %}
+</ul>
+
+<p> Años hasta el 2050:</p>
+{% endblock %}

@@ -1,0 +1,37 @@
+
+{% extends 'layout.html' %}
+{% block title %} Fotos destacadas {% endblock %}
+{% block content %}
+    {{ block.super }}
+    <h1 class="title">Imagenes del mundial</h1>
+    <!--<h3> Soy Carlos Salazar </h3>-->
+    <p>
+        Aqui podras encontrar diferentes imagenes 
+        los eventos mas importantes del mundialllll
+    </p>
+    <div class="imagen_1">
+    {% load static %}
+    <img src="{% static 'images/Balon.jpg' %}" alt="balon" title="balon" height="360" width="640"/>
+    </div>
+<hr> <!-- Línea divisora -->
+    <div class="contenedor-cuadros">
+        <a href="{% url 'jugadores' %}">
+            <div class="cuadro">
+                <h2>Jugadores Importantes</h2>
+                <p>Aquí puedes poner información sobre los jugadores más destacados del Mundial.</p>
+            </div>
+        </a>
+        <a href="{% url 'estadios' %}">
+            <div class="cuadro">
+                <h2>Estadios</h2>
+                <p>Información sobre los estadios donde se jugarán los partidos.</p>
+            </div>
+        </a>
+        <a href="{% url 'momentos' %}">
+            <div class="cuadro">
+                <h2>Momentos Icónicos</h2>
+                <p>Recuerdos y momentos históricos de los mundiales.</p>
+            </div>
+    </div>
+
+{% endblock %}

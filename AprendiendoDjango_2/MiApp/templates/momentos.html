@@ -1,0 +1,33 @@
+{% extends 'layout.html' %}
+{% block title %} Momentos Importantes {% endblock %}
+{% block content %}
+<h1 class="title">Momentos importantes del mundial</h1>
+<p>Aqui se veran los momentos mas importantes del mundial.</p>
+
+<div class="contenedor-jugadores">
+  {% load static %}
+
+  <div class="jugador">
+    <img src="{% static 'images/Raul_gif_2.gif' %}" alt="Raúl celebra" title="Raúl Gol">
+    <h3>Un gol con el corazón</h3>
+    <p>Raúl Jiménez marca en el partido inaugural su primer gol en un Mundial. Más que una anotación, fue un homenaje lleno de emoción y fuerza dedicado a su padre, recientemente fallecido, convirtiendo el momento en uno de los más significativos de su carrera.</p>
+  </div>
+
+  <div class="jugador">
+    <img src="{% static 'images/South.gif' %}" alt="Cara de What" title="What?">
+    <h3>¿Qué dijo el árbitro?</h3>
+    <p>El árbitro se prepara para sacar la roja, pero al hablar en inglés los jugadores sudafricanos se quedan como: “bro, ¿alguien trae subtítulos?”. La confusión es tan grande que parece sketch de comedia en pleno partido.</p>
+  </div>
+  <div class="jugador">
+    <img src="{% static 'images/Tala.gif' %}" alt="Tala" title="Tala atajada">
+    <h3>Atajada del partido</h3>
+    <p>Con esta atajada el Tala Rangel asegura la victoria de México a unos pocos minutos del final</p>
+  </div>
+  <div class="jugador">
+    <img src="{% static 'images/Ochoa.gif' %}" alt="Ochoa" title="Ochoa Entra">
+    <h3>Ultimo Partido De Ochoa</h3>
+    <p>Momento nostalgico por la entrada de Ochoa que emociona a todo el estadio por su ultimo partido y sexto mundial.</p>
+  </div>
+
+</div>
+{% endblock %}
